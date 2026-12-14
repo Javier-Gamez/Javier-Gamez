@@ -1,12 +1,11 @@
-<div align="center">
+# Javier Gamez
 
-# Hola, soy Javier Gamez 👋
+Machine Learning · Análisis de datos · ESCOM-IPN
 
-### Desarrollador enfocado en Machine Learning · ESCOM-IPN
+> Convierto datos en respuestas.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectemos-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/javier-gamez-ipn)
-
-</div>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/javier-gamez-ipn)
+[![Proyecto actual: Ecobici](https://img.shields.io/badge/Proyecto_actual-Ecobici-444441?style=for-the-badge)](https://github.com/Javier-Gamez/analisis-ecobici)
 
 ## 👨‍💻 Sobre mí
 
